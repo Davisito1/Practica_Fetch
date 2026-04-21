@@ -11,6 +11,9 @@ function Nav() {
                 <Link to="/dragon" className="hover:underline">
                     DragonBall
                 </Link>
+                <Link to="/r&m" className="hover:underline">
+                    Rick & Morty
+                </Link>
             </div>
         </nav>
     );
